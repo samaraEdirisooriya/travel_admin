@@ -1,0 +1,7 @@
+﻿Analyzing travel_admin...                                       
+
+  error - The argument type 'String' can't be assigned to the parameter type 'double'.  - lib\features\dashboard\presentation\dashboard_screen.dart:372:24 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'double'.  - lib\features\dashboard\presentation\dashboard_screen.dart:381:24 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'double'.  - lib\features\dashboard\presentation\dashboard_screen.dart:390:24 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'double'.  - lib\features\dashboard\presentation\dashboard_screen.dart:399:24 - argument_type_not_assignable
+

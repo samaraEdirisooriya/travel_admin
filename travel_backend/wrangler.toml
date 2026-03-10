@@ -1,0 +1,13 @@
+name = "travel-backend"
+compatibility_date = "2024-03-20"
+main = "src/index.ts"
+
+[ai]
+binding = "AI"
+
+# Uncomment and replace DB_ID after running `npm run db:create`
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "travel-db"
+# database_id = "YOUR-DATABASE-ID-HERE"
+# migrations_dir = "migrations"
